@@ -1,0 +1,129 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing:border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+  max-width:80%;
+  height:600px;
+  margin: 20px auto;
+  border: 2px solid purple;
+  margin-left: 100px;
+  border-radius: 10px;
+}
+h3{
+  font-size:18px;
+  font-weight:600;
+  margin-bottom: 20px;
+  text-align: center;
+  padding: 10px;
+  border-bottom: 1px dashed #ccc;
+  color: darkslategray;
+}
+.btn{
+  color: #ccc;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.blue{
+  background-color: blue;
+}
+.blue:hover{
+  background-color: rgb(58, 58, 197);
+}
+.red{
+  background-color:crimson;
+}
+
+.red:hover{
+  background-color: rgb(227, 80, 75);
+}
+.input-search {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.input-search input {
+  width: 300px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none ;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  cursor: pointer;
+}
+.table th,
+.table td{
+  border: 1px solid #ccc;
+  padding: 6px;
+}
+
+.table th{
+  background-color: #c2b1df;
+}
+
+.table tr:nth-child(even){
+
+  background-color: #c2b1df;
+}
+.table tr:hover{
+  background-color: #a919cd;
+}.CreateUser {
+  display: block;
+  position: fixed;
+  z-index: 1;
+  top:0;
+  left:0;
+  height: 100%;
+  width:100%;
+  background-color: rgb(0, 0, 0,0.5);
+  overflow: auto;
+}
+.CreateUserContainer{
+  background-color: #fefefe;
+  margin:10% auto;
+  padding: 20px;
+  border: 2px solid #888;
+  border-radius: 5px;
+  width:80%;
+}
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+.close:hover,
+.close:focus{
+  color: #000;
+  cursor: pointer;
+}
+
+.CreateUserContainer h2{
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.input-record{
+  margin: 10px;
+}
+.input-record label{
+  display: block;
+  margin-bottom: 5px;
+}
+.input-record input{
+  width:100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  outline: none;
+}
